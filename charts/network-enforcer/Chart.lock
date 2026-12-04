@@ -1,6 +1,6 @@
 dependencies:
 - name: opentelemetry-ebpf-instrumentation
   repository: https://open-telemetry.github.io/opentelemetry-helm-charts
-  version: 0.16.5
-digest: sha256:fd7730ee0c26bd61b15505cfb59d9145a61c5e2db4a89c3e12cbe1b38eaa2f6d
-generated: "2026-11-24T19:58:53.582423756Z"
+  version: 0.16.7
+digest: sha256:b16893ecfb39cd7cf716af2aac0d7a663426f60f3aad34defac83ac311426119
+generated: "2026-12-04T22:21:11.66440923Z"
